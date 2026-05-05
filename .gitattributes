@@ -1,0 +1,4 @@
+CSV/eez.csv filter=lfs diff=lfs merge=lfs -text
+CSV/fishing_entity.csv filter=lfs diff=lfs merge=lfs -text
+CSV/global.csv filter=lfs diff=lfs merge=lfs -text
+CSV/*.csv filter=lfs diff=lfs merge=lfs -text
